@@ -1,0 +1,69 @@
+/* Custom Styling for Sales Forecasting Dashboard */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif;
+}
+
+.main {
+    background: #0f172a;
+}
+
+/* KPI Cards styling */
+.metric-container {
+    background: rgba(30, 41, 59, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    text-align: center;
+}
+
+.metric-label {
+    color: #94a3b8;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    margin-bottom: 8px;
+}
+
+.metric-value {
+    color: #f8fafc;
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+    background-color: #1e293b;
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.stButton>button {
+    width: 100%;
+    border-radius: 8px;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.stButton>button:hover {
+    background-color: #2563eb;
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.4);
+}
+
+/* Chart Title */
+.chart-header {
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: #f8fafc;
+    font-weight: 700;
+    border-left: 4px solid #3b82f6;
+    padding-left: 10px;
+}
