@@ -1,71 +1,71 @@
-Support Ticket Classification System
-1. Overview
+Sales & Demand Forecasting for Businesses
+🚀 Overview
 
-This project is an AI-based system that automatically classifies customer support tickets into categories and assigns priority levels. It helps organizations streamline support operations and respond to issues faster.
+This project focuses on predicting future sales using historical business data. It helps organizations make smarter decisions related to inventory, production, and demand planning.
 
-2. Objective
-Automate support ticket classification
-Assign priority levels (High, Medium, Low)
-Reduce manual effort in customer support
-Improve response time and efficiency
-3. Dataset
+🎯 Objective
+Predict future sales trends
+Analyze historical sales data
+Support business decision-making
+Reduce overstock and stock shortages
+📂 Dataset
 
-The dataset contains customer support tickets with fields such as:
+The dataset contains historical sales information with features such as:
 
-Ticket Text / Description
-Category (Billing, Technical, General, etc.)
-Priority Level
-4. Features
-Text preprocessing (cleaning, tokenization, stopword removal)
-NLP-based classification
-Priority prediction
-Model evaluation (Accuracy, Precision, Recall, F1-score)
-Data visualization and analytics
-5. Technologies Used
+Date
+Product Name
+Sales Quantity
+Price
+Revenue
+⚙️ Features
+Data preprocessing and cleaning
+Time series forecasting
+Sales trend visualization
+Future demand prediction
+Business insights generation
+🧠 Technologies Used
 Python
-NLTK / spaCy – Text preprocessing
-Scikit-learn – Machine learning models
-Pandas & NumPy – Data handling
+Pandas & NumPy – Data processing
 Matplotlib / Seaborn – Visualization
+Scikit-learn – Machine learning
+ARIMA / Prophet – Forecasting models
 Streamlit / Flask (optional) – Web interface
-6. Workflow
+🔄 Workflow
 Data Collection
 Data Preprocessing
-Feature Extraction (TF-IDF / Count Vectorizer)
-Model Training (Naive Bayes / Logistic Regression / SVM)
-Ticket Classification
-Priority Prediction
-Model Evaluation
-7. Output
-Predicted ticket category
-Assigned priority level
-Performance metrics (Accuracy, Precision, Recall, F1-score)
-Visual insights (charts & graphs)
-8. Key Benefits
-Faster ticket handling
-Reduced manual workload
-Improved customer satisfaction
-Better support analytics
-9. How to Run
+Exploratory Data Analysis (EDA)
+Model Building
+Forecasting Future Sales
+Visualization of Results
+📈 Output
+Sales trend graphs
+Forecasted sales values
+Actual vs Predicted comparison
+Business insights
+💡 Key Insights
+Identifies peak and low sales periods
+Helps optimize inventory management
+Supports strategic planning
+▶️ How to Run
 # Clone the repository
-git clone https://github.com/your-username/support-ticket-classification.git
+git clone https://github.com/your-username/sales-forecasting.git
 
 # Navigate to project folder
-cd support-ticket-classification
+cd sales-forecasting
 
 # Install dependencies
 pip install -r requirements.txt
 
 # Run the project
 python app.py
-10. Applications
-Customer support centers
-IT helpdesk systems
-SaaS platforms
-11. Contribution
+📌 Applications
+Retail businesses
+E-commerce platforms
+Supply chain management
+🤝 Contribution
 
-Contributions are welcome! Feel free to fork the repository and submit a pull request.
+Contributions are welcome! Feel free to fork this repo and submit a pull request.
 
-12. License
+📄 License
 
 This project is open-source and available under the MIT License.
